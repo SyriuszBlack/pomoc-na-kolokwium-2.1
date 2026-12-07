@@ -1,0 +1,1 @@
+# pomoc-na-kolokwium-2.1
